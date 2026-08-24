@@ -1,0 +1,24 @@
+{
+    "default_part": "XC7A100TCSG324-1",
+    "values": {
+        "top": "uart_top"
+    },
+    "dependencies": {
+        "sources": [
+            "uart_tx.v",
+            "uart_rx.v",
+            "uart_top.v"
+        ],
+        "synth_log": "synth.log",
+        "pack_log": "pack.log"
+    },
+    "XC7A100TCSG324-1": {
+        "default_target": "bitstream",
+        "dependencies": {
+            "build_dir": "build/arty_100",
+            "xdc": [
+                "arty.xdc"
+            ]
+        }
+    }
+}
